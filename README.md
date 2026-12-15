@@ -122,3 +122,8 @@ Inspecting `SilverPalaceLauncherGlobal.exe`, `launchbase_dynamic.dll`, and `libD
    - Specifically, how `Lys-Client-Pub` + `Lys-Sign` are generated and what `Lys-Service` identifier string the launcher expects—which would allow clean querying of `/api/v2/launch/getGameDataV7` and `/api/v2/launch/checkUpdate` for automated patch/manifest tracking without running the Windows launcher.
 6. **How is initial player UID assigned at launch?**
    - Does `gatesvr01`/`02`/`03` assign UIDs sequentially on first `scene-server` character creation, per-gate-shard, or are UIDs pre-derived from Elementa SDK `/v3` account IDs / region prefixes?
+
+---
+
+## See More Of My Search And Questions:
+[LINUX_RX580_COMPABILITY](./LINUX_RX580_COMPATIBILITY.md)

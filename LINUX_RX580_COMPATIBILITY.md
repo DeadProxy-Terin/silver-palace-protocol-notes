@@ -6,6 +6,12 @@ Covers standalone launcher failures, `ntfs3` prefix constraints, `dwproton` vs `
 
 ---
 
+![Silver Palace Performance Report](images/SilverPalaceClient-Win64-Shipping_2026-12-15_13-07-47_report_1.png)
+
+![Silver Palace Performance Report_2](images/SilverPalaceClient-Win64-Shipping_2026-12-15_13-46-33_report_2.png)
+
+---
+
 ## 1. Test Environment & Hardware Baseline
 
 - **OS / Kernel:** Arch Linux x86_64 (`Linux 7.3.8-arch1-1`)
